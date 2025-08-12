@@ -1,0 +1,9 @@
+USE maemyuk;
+
+CREATE TABLE IF NOT EXISTS saran_kritik (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    nama VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL,
+    pesan TEXT NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
